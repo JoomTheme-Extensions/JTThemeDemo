@@ -1,8 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="JT Theme Demo — Template catalogs and responsive previews for Joomla 6">
-<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101c39"/><stop offset="1" stop-color="#28499c"/></linearGradient><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#9ce8df"/><stop offset="1" stop-color="#627eeb"/></linearGradient></defs>
-<rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-<g font-family="DejaVu Sans, sans-serif"><text x="65" y="78" fill="#71e7cf" font-size="19" font-weight="700" letter-spacing="4">JOOMTHEME   /   JOOMLA 6</text><text x="61" y="168" font-size="68" font-weight="700" letter-spacing="-3" fill="white">JT Theme Demo</text><text x="65" y="222" fill="#deebff" font-size="25">Template catalogs and responsive previews</text></g>
-<g transform="translate(731 44)"><rect width="338" height="210" rx="13" fill="white"/><g fill="#7992c9"><circle cx="16" cy="14" r="4"/><circle cx="30" cy="14" r="4"/><circle cx="44" cy="14" r="4"/></g>
-<rect x="10" y="28" width="318" height="123" rx="6" fill="url(#sky)"/><circle cx="235" cy="64" r="22" fill="#fff3c5"/><path d="M10 131L106 67 214 151H10Z" fill="#3151a3"/><path d="M85 151L193 91 235 118 289 78 328 111V151Z" fill="#192e66"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 510" width="1280" height="510" role="img" aria-labelledby="title">
+<title id="title">JT Theme Demo for Joomla — responsive template previews</title>
+<defs>
+ <linearGradient id="mint" x2="1" y2="1"><stop stop-color="#ecfff8"/><stop offset="1" stop-color="#b8f1df"/></linearGradient>
+ <linearGradient id="navy"><stop stop-color="#132957"/><stop offset="1" stop-color="#3a407c"/></linearGradient>
+ <filter id="shadow" x="-40%" width="180%" y="-40%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#122951" flood-opacity=".16"/></filter>
+ <g id="window" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="-12" y="-10" width="24" height="20" rx="3"/><path d="M-12 -3H12M-7 3H1"/></g>
+ <path id="spark" d="M0-12Q1-1 12 0Q1 1 0 12Q-1 1-12 0Q-1-1 0-12"/>
+</defs>
+<rect width="1280" height="510" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#102343">
+ <rect x="62" y="59" width="42" height="42" rx="11" fill="#00aa78"/>
+ <use href="#window" transform="translate(83 80)" color="white"/>
+ <text x="119" y="88" font-size="25" font-weight="bold">JoomTheme Extensions</text>
+ <g font-size="98" font-weight="bold" letter-spacing="-5"><text x="57" y="219">JT Theme</text><text x="57" y="320" fill="#009b6e">Demo</text></g>
+ <text x="63" y="390" font-size="32">Template catalogs and</text><text x="63" y="430" font-size="32">live previews for Joomla.</text>
+ <path d="M545 227C521 117 627 81 766 92S1014-4 1163 79C1320 173 1185 442 1052 471S948 411 782 438S563 339 545 227" fill="url(#mint)"/>
+ <use href="#spark" x="584" y="85" fill="#ffa226"/><use href="#spark" x="1164" y="417" fill="#00a57c"/>
+ <path d="M522 160l-18-9m22-4-10-18m3 46-18 3" fill="none" stroke="#08b487" stroke-width="6" stroke-linecap="round"/>
+<g transform="translate(605 73) scale(1.48)"><rect width="338" height="210" rx="13" filter="url(#shadow)" fill="white"/><g fill="#7992c9"><circle cx="16" cy="14" r="4"/><circle cx="30" cy="14" r="4"/><circle cx="44" cy="14" r="4"/></g>
+<rect x="10" y="28" width="318" height="123" rx="6" fill="url(#mint)"/><circle cx="235" cy="64" r="22" fill="#fff3c5"/><path d="M10 131L106 67 214 151H10Z" fill="#00aa78"/><path d="M85 151L193 91 235 118 289 78 328 111V151Z" fill="url(#navy)"/>
 <path d="M17 172H145M17 188H215" stroke="#cad9ee" stroke-width="8" stroke-linecap="round"/><path d="M170 210v24M110 234h120" stroke="white" stroke-width="10" stroke-linecap="round"/>
-<rect x="277" y="62" width="119" height="178" rx="16" fill="#14254e" stroke="#92aee8" stroke-width="3"/><rect x="285" y="72" width="103" height="157" rx="10" fill="white"/><rect x="291" y="91" width="91" height="70" rx="4" fill="url(#sky)"/><path d="M291 147l34-32 25 22 32-16v40h-91Z" fill="#26428b"/><path d="M297 176h71M297 187h47" stroke="#cad9ee" stroke-width="6" stroke-linecap="round"/><rect x="294" y="201" width="48" height="14" rx="7" fill="#127568"/></g></svg>
+<rect x="277" y="62" width="119" height="178" rx="16" fill="#14254e" stroke="#92aee8" stroke-width="3"/><rect x="285" y="72" width="103" height="157" rx="10" fill="white"/><rect x="291" y="91" width="91" height="70" rx="4" fill="url(#sky)"/><path d="M291 147l34-32 25 22 32-16v40h-91Z" fill="#132957"/><path d="M297 176h71M297 187h47" stroke="#cad9ee" stroke-width="6" stroke-linecap="round"/><rect x="294" y="201" width="48" height="14" rx="7" fill="#009b6e"/></g></g></svg>
+
