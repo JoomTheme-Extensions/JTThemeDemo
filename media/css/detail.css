@@ -1,0 +1,23 @@
+/** Copyright (C) 2026 JoomTheme. License: GPL-2.0-or-later. */
+.jt-detail .jt-detail__header { margin-block: 1.5rem; }
+.jt-detail .jt-detail__category { margin-block-end: .5rem; }
+.jt-detail .jt-detail__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1.25rem; }
+.jt-detail .jt-detail__layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+.jt-detail .jt-detail__hero { margin: 0 0 1rem; }
+.jt-detail .jt-detail__hero > img { display: block; width: 100%; height: auto; max-height: 48rem; object-fit: contain; object-position: top; border: 1px solid var(--bs-border-color, #dce1e9); border-radius: .75rem; }
+.jt-detail .jt-detail__hero figcaption { margin-block-start: .75rem; }
+.jt-detail .jt-detail__thumbnails { display: flex; flex-wrap: wrap; gap: .75rem; }
+.jt-detail .jt-detail__thumbnails a { display: block; width: 7rem; padding: .25rem; border: 2px solid transparent; border-radius: .5rem; }
+.jt-detail .jt-detail__thumbnails [aria-current="true"] { border-color: var(--bs-primary, #243f80); }
+.jt-detail .jt-detail__thumbnails img { display: block; width: 100%; height: 4.5rem; object-fit: cover; object-position: top; border-radius: .25rem; }
+.jt-detail .jt-detail__thumbnails a:focus-visible { outline: 3px solid var(--bs-primary, #243f80); outline-offset: 3px; }
+.jt-detail .jt-detail__description { margin-block-start: 2rem; overflow-wrap: anywhere; }
+.jt-detail .jt-detail__information { padding: 1.25rem; border: 1px solid var(--bs-border-color, #dce1e9); border-radius: .75rem; align-self: start; overflow-wrap: anywhere; }
+.jt-detail .jt-detail__information h2 { font-size: 1.25rem; }
+.jt-detail .jt-detail__information dd { margin-inline-start: 0; margin-block-end: 1rem; }
+@media (min-width: 992px) {
+    .jt-detail .jt-detail__layout { grid-template-columns: minmax(0, 1fr) minmax(14rem, 20rem); }
+}
+
+.jt-detail { min-width: 0; overflow-wrap: anywhere; }
+.jt-detail .jt-detail__hero > img { box-sizing: border-box; }

@@ -1,0 +1,1 @@
+-- 0.8.11: mobile preview toolbar and accessible Details menu; no database schema changes.

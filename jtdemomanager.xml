@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (C) 2026 JoomTheme. License: GPL-2.0-or-later. -->
+<extension type="component" method="upgrade">
+    <name>JT Theme Demo</name>
+    <element>com_jtdemomanager</element>
+    <creationDate>25 December 2026</creationDate>
+    <author>JoomTheme</author>
+    <authorUrl>https://github.com/JoomTheme-Extensions/JTThemeDemo</authorUrl>
+    <authorEmail>info@joomlatr.org</authorEmail>
+    <copyright>Copyright (C) 2026 JoomTheme</copyright>
+    <license>GPL-2.0-or-later</license>
+    <version>1.0.0</version>
+    <description>COM_JTDEMOMANAGER_XML_DESCRIPTION</description>
+    <namespace path="src">JoomTheme\Component\JtDemoManager</namespace>
+    <scriptfile>script.php</scriptfile>
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.mysql.utf8mb4.sql</file>
+            <file driver="postgresql" charset="utf8">sql/install.postgresql.utf8.sql</file>
+        </sql>
+    </install>
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8mb4.sql</file>
+            <file driver="postgresql" charset="utf8">sql/uninstall.postgresql.utf8.sql</file>
+        </sql>
+    </uninstall>
+    <files folder="site">
+        <folder>language</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <media destination="com_jtdemomanager" folder="media">
+        <folder>css</folder>
+        <folder>js</folder>
+    </media>
+    <administration>
+        <menu link="option=com_jtdemomanager" img="class:desktop">COM_JTDEMOMANAGER</menu>
+        <submenu>
+            <menu link="option=com_jtdemomanager&amp;view=dashboard">COM_JTDEMOMANAGER_MENU_DASHBOARD</menu>
+            <menu link="option=com_jtdemomanager&amp;view=demos">COM_JTDEMOMANAGER_DEMOS</menu>
+            <menu link="option=com_categories&amp;extension=com_jtdemomanager">COM_JTDEMOMANAGER_CATEGORIES</menu>
+        </submenu>
+        <files folder="administrator">
+            <filename>access.xml</filename>
+            <filename>config.xml</filename>
+            <folder>forms</folder>
+            <folder>language</folder>
+            <folder>services</folder>
+            <folder>sql</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+        </files>
+    </administration>
+    <update>
+        <schemas>
+            <schemapath type="mysql">sql/updates/mysql</schemapath>
+            <schemapath type="postgresql">sql/updates/postgresql</schemapath>
+        </schemas>
+    </update>
+    <changelogurl>https://raw.githubusercontent.com/JoomTheme-Extensions/JTThemeDemo/main/updates/changelog.xml</changelogurl>
+    <updateservers>
+        <server type="extension" priority="1" name="JT Theme Demo Updates">https://raw.githubusercontent.com/JoomTheme-Extensions/JTThemeDemo/main/updates/update.xml</server>
+    </updateservers>
+</extension>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (C) 2026 JoomTheme. License: GPL-2.0-or-later. -->
+<config>
+    <fieldset name="tracking" label="COM_JTDEMOMANAGER_TRACKING">
+        <field name="count_previews" type="radio" label="COM_JTDEMOMANAGER_COUNT_PREVIEWS"
+            description="COM_JTDEMOMANAGER_COUNT_PREVIEWS_DESC" default="1" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+    </fieldset>
+    <fieldset name="catalog" label="COM_JTDEMOMANAGER_CATALOG_OPTIONS">
+        <field name="result_count" type="list" label="COM_JTDEMOMANAGER_COUNT_DISPLAY" default="filtered" filter="cmd" validate="options">
+            <option value="filtered">COM_JTDEMOMANAGER_FILTERED_ONLY</option>
+            <option value="always">JSHOW</option>
+            <option value="never">JHIDE</option>
+        </field>
+        <field name="card_ratio" type="list" label="COM_JTDEMOMANAGER_RATIO" default="auto" filter="cmd" validate="options">
+            <option value="auto">COM_JTDEMOMANAGER_RATIO_AUTO</option>
+            <option value="wide">16:9</option>
+            <option value="classic">4:3</option>
+        </field>
+        <field name="screenshot_first" type="radio" label="COM_JTDEMOMANAGER_FIRST" description="COM_JTDEMOMANAGER_FIRST_DESC" default="0" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="hide_empty_categories" type="radio" label="COM_JTDEMOMANAGER_HIDE_EMPTY" default="0" filter="integer" layout="joomla.form.field.radio.switcher">
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="catalog_columns" type="list" label="COM_JTDEMOMANAGER_COLUMNS"
+            description="COM_JTDEMOMANAGER_COLUMNS_DESC" default="3" filter="integer" validate="options">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+        </field>
+    </fieldset>
+    <fieldset name="permissions" label="JCONFIG_PERMISSIONS_LABEL">
+        <field name="rules" type="rules" label="JCONFIG_PERMISSIONS_LABEL"
+            validate="rules" filter="rules" component="com_jtdemomanager" section="component" />
+    </fieldset>
+</config>

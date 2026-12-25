@@ -1,0 +1,1 @@
+-- 0.8.7: sandbox redirect fix is enforced in PHP; no database schema change.

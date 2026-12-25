@@ -1,0 +1,1 @@
+-- 0.8.10: reset frontend catalog sort fieldset margins to align search, sort and filter controls; no database schema change.

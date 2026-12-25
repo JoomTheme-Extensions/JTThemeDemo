@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (C) 2026 JoomTheme. License: GPL-2.0-or-later. -->
+<metadata>
+    <layout title="COM_JTDEMOMANAGER_CATALOG_MENU_TITLE" option="COM_JTDEMOMANAGER_CATALOG_MENU_TITLE">
+        <message>COM_JTDEMOMANAGER_CATALOG_MENU_DESCRIPTION</message>
+    </layout>
+    <fields name="params">
+        <fieldset name="basic" label="COM_JTDEMOMANAGER_CATALOG_OPTIONS">
+            <field name="catalog_columns" type="list" label="COM_JTDEMOMANAGER_COLUMNS"
+                description="COM_JTDEMOMANAGER_COLUMNS_DESC" default="0" filter="integer" validate="options">
+                <option value="0">JGLOBAL_USE_GLOBAL</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+            </field>
+        </fieldset>
+    </fields>
+</metadata>

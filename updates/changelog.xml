@@ -1,1 +1,15 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<changelogs>
+  <changelog>
+    <element>com_jtdemomanager</element>
+    <type>component</type>
+    <version>1.0.0</version>
+    <addition>
+      <item>Browse templates by category, popularity, date or curated order.</item>
+      <item>Preview live sites at different widths, rotate the viewport or switch to screenshots.</item>
+      <item>Manage screenshots, badges, product links and metadata in Atum.</item>
+    </addition>
+    <change><item>Catalog cards preserve the original image ratio by default.</item></change>
+    <note><item>Requires Joomla 6.2.2 or later in the 6.x series and PHP 8.3 or later. Install over existing versions to retain demo records.</item></note>
+  </changelog>
+</changelogs>

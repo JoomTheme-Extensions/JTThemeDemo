@@ -1,1 +1,22 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<updates>
+  <update>
+    <name>JT Theme Demo</name>
+    <description>Template catalog and responsive live previews for Joomla.</description>
+    <element>com_jtdemomanager</element>
+    <type>component</type>
+    <version>1.0.0</version>
+    <client>administrator</client>
+    <infourl title="JT Theme Demo 1.0.0">https://github.com/JoomTheme-Extensions/JTThemeDemo/releases/tag/v1.0.0</infourl>
+    <changelogurl>https://raw.githubusercontent.com/JoomTheme-Extensions/JTThemeDemo/main/updates/changelog.xml</changelogurl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/JoomTheme-Extensions/JTThemeDemo/releases/download/v1.0.0/com_jtdemomanager-1.0.0.zip</downloadurl>
+    </downloads>
+    <sha256>9a591291710572a5601b5fa5eadbf017ec6ae95938e870530ddc257ad6f51f4c</sha256>
+    <tags><tag>stable</tag></tags>
+    <maintainer>JoomTheme</maintainer>
+    <maintainerurl>https://github.com/JoomTheme-Extensions</maintainerurl>
+    <targetplatform name="joomla" version="^6\.(?:[2-9]|[1-9][0-9]+)(?:\.|$)"/>
+    <php_minimum>8.3.0</php_minimum>
+  </update>
+</updates>

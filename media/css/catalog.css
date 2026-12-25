@@ -1,0 +1,86 @@
+/** Copyright (C) 2026 JoomTheme. License: GPL-2.0-or-later. */
+/* Component-scoped layout only; colors inherit Bootstrap 5 / Joomla theme tokens. */
+.com-jtdemomanager .jt-catalog__header { display:grid; grid-template-columns:minmax(0,1fr); gap:1.25rem; margin-block-end:2.5rem; }
+.com-jtdemomanager .jt-catalog__intro { min-width:0; }
+.com-jtdemomanager .jt-catalog__intro h1 { font-size:clamp(2rem,3vw,2.75rem); line-height:1.2; margin:0 0 1rem; }
+.com-jtdemomanager .jt-catalog__intro-text { max-width:48rem; margin:0; opacity:.8; line-height:1.6; }
+.com-jtdemomanager .jt-catalog__filters { display:grid; grid-template-columns:minmax(0,1fr) max-content max-content; align-items:center; gap:.75rem; width:100%; min-width:0; margin:0; }
+.com-jtdemomanager .jt-catalog__search { min-width:0; max-width:none; }
+.com-jtdemomanager .jt-catalog__search input { border-radius:999px; padding:.7rem 1.1rem; width:100%; }
+.com-jtdemomanager .jt-catalog__sort { display:flex; flex-wrap:wrap; gap:.2rem; border:1px solid var(--bs-border-color, #ddd); border-radius:999px; padding:.25rem; margin:0; align-self:center; min-width:0; background:var(--bs-tertiary-bg, #f7f7f7); color:var(--bs-body-color, #24282d); }
+.com-jtdemomanager .jt-catalog__sort label { position:relative; margin:0; cursor:pointer; }
+.com-jtdemomanager .jt-catalog__sort input { position:absolute; opacity:0; width:1px; height:1px; }
+.com-jtdemomanager .jt-catalog__sort span { display:block; padding:.45rem 1rem; border-radius:999px; }
+.com-jtdemomanager .jt-catalog__sort input:checked + span { background:var(--bs-body-bg, #fff); box-shadow:0 1px 4px #0002; }
+.com-jtdemomanager .jt-catalog__layout { display:grid; grid-template-columns:minmax(0,1fr); gap:1.5rem; }
+.com-jtdemomanager .jt-catalog__sidebar { display:none; }
+.com-jtdemomanager .jt-catalog__results { min-width:0; }
+.com-jtdemomanager .jt-catalog__result-count { margin-block:0 1rem; }
+.com-jtdemomanager .jt-catalog__mobile-filter { grid-column:1 / -1; grid-row:2; min-width:0; }
+.com-jtdemomanager .jt-catalog__submit { grid-column:3; grid-row:1; justify-self:end; white-space:nowrap; }
+.com-jtdemomanager .jt-catalog__mobile-filter summary { cursor:pointer; padding:.6rem .75rem; border:1px solid var(--bs-border-color, #dce1e9); border-radius:.5rem; }
+.com-jtdemomanager .jt-catalog__mobile-filter[open] select { margin-block-start:.5rem; }
+.com-jtdemomanager .jt-catalog__category-list { list-style:none; padding:0; margin:0; }
+.com-jtdemomanager .jt-catalog__category-list a { display:flex; align-items:start; justify-content:space-between; gap:.75rem; padding:.65rem .75rem; border-radius:.5rem; color:inherit; text-decoration:none; overflow-wrap:anywhere; }
+.com-jtdemomanager .jt-catalog__category-list a:hover { background:var(--bs-secondary-bg, #eef1f5); }
+.com-jtdemomanager .jt-catalog__category-list [aria-current="page"] { background:var(--bs-primary-bg-subtle, #e7edfb); color:var(--bs-primary-text-emphasis, #243f80); font-weight:650; }
+.com-jtdemomanager .jt-catalog__count { flex-shrink:0; font-variant-numeric:tabular-nums; }
+.com-jtdemomanager .jt-catalog__grid { display:grid; grid-template-columns:minmax(0,1fr); gap:1.25rem; }
+.com-jtdemomanager .jt-catalog__cell { display:flex; min-width:0; }
+.com-jtdemomanager .jt-catalog__card { display:flex; flex-direction:column; width:100%; height:100%; border:1px solid var(--bs-border-color, #dce1e9); border-radius:1rem; overflow:hidden; background:var(--bs-body-bg, #fff); }
+.com-jtdemomanager .jt-catalog__card .card-body { display:flex; flex:1; flex-direction:column; min-width:0; padding:1.25rem; }
+.com-jtdemomanager .jt-catalog__card .card-title { overflow-wrap:anywhere; }
+.com-jtdemomanager .jt-catalog__image-link { display:block; overflow:hidden; padding:var(--jt-inset); border-radius:var(--jt-radius); background:var(--bs-tertiary-bg, #eef1f5); color:inherit; text-decoration:none; }
+.com-jtdemomanager .jt-catalog__card { --jt-radius:16px; --jt-inset:6px; }
+.com-jtdemomanager[data-ratio="auto"] .jt-catalog__canvas { display:block; aspect-ratio:auto; }
+.com-jtdemomanager[data-ratio="auto"] .jt-catalog__image { width:100%; height:auto; max-height:none; }
+.com-jtdemomanager .jt-catalog__canvas { display:grid; grid-template: minmax(0,1fr) / minmax(0,1fr); place-items:center; width:100%; aspect-ratio:var(--jt-ratio,16/9); }
+.com-jtdemomanager .jt-catalog__image { display:block; width:auto; height:auto; max-width:100%; max-height:100%; object-fit:contain; border-radius:calc(var(--jt-radius) - var(--jt-inset)); }
+.com-jtdemomanager[data-ratio="classic"] { --jt-ratio:4/3; }
+.com-jtdemomanager :is(.jt-catalog__image-link,.jt-catalog__card) { position:relative; }
+.com-jtdemomanager .jt-catalog__overlay { position:absolute; inset:0; display:grid; place-items:center; background:#0b1c4166; color:white; opacity:0; pointer-events:none; }
+.com-jtdemomanager .jt-catalog__image-link:is(:hover,:focus-visible) .jt-catalog__overlay { opacity:1; }
+@media (prefers-reduced-motion:no-preference) {
+  .com-jtdemomanager .jt-catalog__overlay { transition:opacity .18s ease; }
+}
+.com-jtdemomanager .jt-catalog__price { position:absolute; inset-block-start:.65rem; inset-inline-end:.65rem; background:#23345e; color:white; padding:.24rem .65rem; font-size:.8rem; font-weight:700; border-radius:2rem; pointer-events:none; }
+.com-jtdemomanager .jt-catalog__price--free { background:#116342; }
+.com-jtdemomanager .jt-catalog__description { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+.com-jtdemomanager .jt-catalog__actions { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:auto; padding-top:.75rem; }
+.com-jtdemomanager .jt-catalog__placeholder { aspect-ratio:var(--jt-ratio,16/9); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1rem; padding:1rem; text-align:center; border-radius:calc(var(--jt-radius) - var(--jt-inset)); background:var(--bs-secondary-bg, #eef2fa); color:var(--bs-secondary-color, #394b6a); }
+.com-jtdemomanager .jt-catalog__placeholder-icon { position:relative; width:3.5rem; height:2.5rem; border:2px solid currentColor; border-radius:.4rem; }
+.com-jtdemomanager .jt-catalog__placeholder-icon::after { content:''; position:absolute; inset:.5rem; border-block-end:2px solid currentColor; transform:skewY(-15deg); }
+.com-jtdemomanager .jt-catalog__badge { align-self:flex-start; max-width:100%; margin-block-end:.7rem; padding:.25rem .65rem; border-radius:999px; background:var(--bs-primary-bg-subtle, #eef2fa); color:var(--bs-primary-text-emphasis, #243f80); font-size:.8rem; text-decoration:none; overflow-wrap:anywhere; }
+.com-jtdemomanager .jt-catalog__category-list a:focus-visible,
+.com-jtdemomanager .jt-catalog__sort input:focus-visible + span,
+.com-jtdemomanager .jt-catalog__actions a:focus-visible,
+.com-jtdemomanager .jt-catalog__image-link:focus-visible,
+.com-jtdemomanager .jt-catalog__badge:focus-visible { outline:3px solid var(--bs-primary, #243f80); outline-offset:3px; }
+@media (min-width:640px) {
+  .com-jtdemomanager .jt-catalog__grid--2,
+  .com-jtdemomanager .jt-catalog__grid--3,
+  .com-jtdemomanager .jt-catalog__grid--4 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width:992px) {
+  .com-jtdemomanager .jt-catalog__layout { grid-template-columns:minmax(10rem,16%) minmax(0,1fr); gap:2rem; }
+  .com-jtdemomanager .jt-catalog__sidebar { display:block; }
+  .com-jtdemomanager .jt-catalog__mobile-filter { display:none; }
+}
+@media (min-width:1200px) {
+  .com-jtdemomanager .jt-catalog__grid--3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .com-jtdemomanager .jt-catalog__grid--4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media (max-width:767px) {
+  .com-jtdemomanager .jt-catalog__filters { grid-template-columns:minmax(0,1fr) auto; }
+  .com-jtdemomanager .jt-catalog__search { grid-column:1 / -1; grid-row:1; }
+  .com-jtdemomanager .jt-catalog__sort { grid-column:1 / -1; grid-row:2; justify-self:start; border-radius:1.25rem; }
+  .com-jtdemomanager .jt-catalog__submit { grid-column:2; grid-row:3; }
+  .com-jtdemomanager .jt-catalog__mobile-filter { grid-column:1; grid-row:3; min-width:0; overflow-wrap:anywhere; }
+}
+@media (max-width:380px) {
+  .com-jtdemomanager .jt-catalog__sort span { padding:.45rem .55rem; }
+  .com-jtdemomanager .jt-catalog__submit .btn { padding-inline:.6rem; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .com-jtdemomanager .jt-catalog__image { transition:none; }
+}

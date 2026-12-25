@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (C) 2026 JoomTheme. License: GPL-2.0-or-later. -->
+<form addruleprefix="JoomTheme\Component\JtDemoManager\Administrator\Rule">
+    <fieldset name="details" label="COM_JTDEMOMANAGER_DEMO_DETAILS">
+        <field name="id" type="hidden" filter="integer" default="0" />
+        <field name="title" type="text" label="JGLOBAL_TITLE" required="true" maxlength="255" filter="string" />
+        <field name="catid" type="category" label="JCATEGORY" extension="com_jtdemomanager"
+            default="0" filter="integer" validate="options" published="0,1,2">
+            <option value="0">COM_JTDEMOMANAGER_UNASSIGNED</option>
+        </field>
+        <field name="alias" type="text" label="JFIELD_ALIAS_LABEL" description="JFIELD_ALIAS_DESC" maxlength="255" filter="string" />
+        <field name="demo_url" type="url" label="COM_JTDEMOMANAGER_FIELD_DEMO_URL"
+            description="COM_JTDEMOMANAGER_FIELD_DEMO_URL_DESC" required="true" maxlength="2048"
+            filter="raw" validate="demourl" message="COM_JTDEMOMANAGER_ERROR_DEMO_URL" />
+        <field name="preview_mode" type="list" label="COM_JTDEMOMANAGER_PREVIEW_MODE" description="COM_JTDEMOMANAGER_PREVIEW_MODE_DESC" default="iframe" filter="cmd" validate="options">
+            <option value="iframe">COM_JTDEMOMANAGER_MODE_IFRAME</option>
+            <option value="image">COM_JTDEMOMANAGER_MODE_IMAGE</option>
+            <option value="external">COM_JTDEMOMANAGER_MODE_EXTERNAL</option>
+        </field>
+        <field name="sandbox_profile" type="list" label="COM_JTDEMOMANAGER_SANDBOX_PROFILE" description="COM_JTDEMOMANAGER_SANDBOX_DESC" default="restricted" filter="cmd" validate="options" showon="preview_mode:iframe">
+            <option value="standard">COM_JTDEMOMANAGER_SANDBOX_STANDARD</option>
+            <option value="restricted">COM_JTDEMOMANAGER_SANDBOX_RESTRICTED</option>
+        </field>
+        <field name="details_url" type="url" label="COM_JTDEMOMANAGER_FIELD_DETAILS_URL"
+            description="COM_JTDEMOMANAGER_FIELD_DETAILS_URL_DESC" maxlength="2048"
+            filter="raw" validate="demourl" message="COM_JTDEMOMANAGER_ERROR_DEMO_URL" />
+        <field name="buy_url" type="url" label="COM_JTDEMOMANAGER_FIELD_BUY_URL"
+            description="COM_JTDEMOMANAGER_FIELD_BUY_URL_DESC" maxlength="2048"
+            filter="raw" validate="demourl" message="COM_JTDEMOMANAGER_ERROR_DEMO_URL" />
+        <field name="description" type="textarea" label="JGLOBAL_DESCRIPTION" rows="10" maxlength="10000" filter="string" />
+        <field name="thumbnail" type="media" label="COM_JTDEMOMANAGER_FIELD_THUMBNAIL"
+            description="COM_JTDEMOMANAGER_FIELD_THUMBNAIL_DESC" directory="" types="images" preview="true"
+            filter="raw" validate="localimage" message="COM_JTDEMOMANAGER_ERROR_THUMBNAIL" />
+        <field name="preview_image" type="media" default="" required="false" label="COM_JTDEMOMANAGER_PREVIEW_IMAGE"
+            description="COM_JTDEMOMANAGER_PREVIEW_IMAGE_DESC" directory="" types="images" preview="true"
+            filter="raw" validate="localimage" message="COM_JTDEMOMANAGER_ERROR_PREVIEW_IMAGE" />
+    </fieldset>
+    <fieldset name="product" label="COM_JTDEMOMANAGER_PRODUCT_INFO">
+        <field name="price_badge" type="list" label="COM_JTDEMOMANAGER_PRICE_BADGE" default="none" filter="cmd" validate="options">
+            <option value="none">JNONE</option>
+            <option value="free">COM_JTDEMOMANAGER_FREE</option>
+            <option value="premium">COM_JTDEMOMANAGER_PREMIUM</option>
+        </field>
+        <field name="template_version" type="text" label="COM_JTDEMOMANAGER_TEMPLATE_VERSION" maxlength="64" filter="string" />
+        <field name="joomla_compat" type="text" label="COM_JTDEMOMANAGER_JOOMLA_COMPAT" maxlength="255" filter="string" />
+        <field name="php_compat" type="text" label="COM_JTDEMOMANAGER_PHP_COMPAT" maxlength="255" filter="string" />
+        <field name="release_date" type="calendar" label="COM_JTDEMOMANAGER_RELEASE_DATE" format="%Y-%m-%d" showtime="false" filter="string" />
+    </fieldset>
+    <fieldset name="screenshots" label="COM_JTDEMOMANAGER_GALLERY">
+        <field name="gallery" type="subform" label="COM_JTDEMOMANAGER_GALLERY" description="COM_JTDEMOMANAGER_GALLERY_DESC"
+            multiple="true" min="0" max="8" validate="Subform" layout="joomla.form.field.subform.repeatable">
+            <form addruleprefix="JoomTheme\Component\JtDemoManager\Administrator\Rule">
+                <field name="image" type="media" label="COM_JTDEMOMANAGER_GALLERY_IMAGE" types="images" preview="true"
+                    filter="raw" validate="localimage" message="COM_JTDEMOMANAGER_ERROR_THUMBNAIL" />
+                <field name="alt" type="text" label="COM_JTDEMOMANAGER_GALLERY_ALT" maxlength="255" filter="string" />
+                <field name="caption" type="text" label="COM_JTDEMOMANAGER_GALLERY_CAPTION" maxlength="255" filter="string" />
+            </form>
+        </field>
+    </fieldset>
+    <fieldset name="seo" label="COM_JTDEMOMANAGER_SEO">
+        <field name="meta_title" type="text" label="COM_JTDEMOMANAGER_META_TITLE" maxlength="255" filter="string" />
+        <field name="meta_description" type="textarea" label="COM_JTDEMOMANAGER_META_DESCRIPTION" rows="3" maxlength="500" filter="string" />
+    </fieldset>
+    <fieldset name="publishing" label="JGLOBAL_FIELDSET_PUBLISHING">
+        <field name="published" type="list" label="JSTATUS" default="0" filter="integer" validate="options">
+            <option value="0">JUNPUBLISHED</option>
+            <option value="1">JPUBLISHED</option>
+            <option value="-2">JTRASHED</option>
+        </field>
+        <field name="access" type="accesslevel" label="JFIELD_ACCESS_LABEL" default="1" filter="integer" validate="options" />
+        <field name="ordering" type="number" label="JFIELD_ORDERING_LABEL" default="0" min="0" filter="integer" />
+    </fieldset>
+</form>

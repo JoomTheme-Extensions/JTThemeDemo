@@ -1,0 +1,1 @@
+-- 0.8.9: media form validation, frontend grid alignment and iframe unload UX fixes; no database schema change.
